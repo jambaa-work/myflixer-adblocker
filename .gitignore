@@ -1,0 +1,6 @@
+.profile/
+.adblock-cache.bin
+node_modules/
+downloads/
+.diagnostics/
+.DS_Store
